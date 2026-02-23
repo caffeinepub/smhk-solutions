@@ -1,0 +1,144 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "SMHK Solutions Business Website",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create hero section with company name, tagline, and description",
+      "acceptanceCriteria": [
+        "Hero section prominently displays 'SMHK SOLUTIONS' as the main heading",
+        "Tagline 'Sales | Service | Installation | Support' is visible below the company name",
+        "Company description is clearly readable and well-formatted"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "create",
+          "description": "Create HeroSection component displaying company name 'SMHK SOLUTIONS', tagline 'Sales | Service | Installation | Support', company description, and hero background image from frontend/public/assets/generated/hero-background.dim_1920x600.jpg"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render HeroSection component at the top of the main page layout"
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create services section listing all 10 services",
+      "acceptanceCriteria": [
+        "All 10 services are displayed in a visually organized grid or list format",
+        "Each service has a clear title matching the exact wording provided",
+        "Services section has a clear heading '🔧 Our Services Include' or similar"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ServicesSection.tsx",
+          "operation": "create",
+          "description": "Create ServicesSection component displaying all 10 services in a grid layout: Computer & Laptop Sales and Service, CCTV Installation & Maintenance, Printer Repair & Setup, Network Solutions & New Network Design, Monitor Repair & Supply, Software Installation (Genuine & Client-Supported Solutions), Mobile Repair & Support, Water Purifier Installation & Service, Air Purifier Service, Fridge & Washing Machine Repair and Maintenance"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ServicesSection component after the HeroSection"
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Create products section displaying 7 product categories",
+      "acceptanceCriteria": [
+        "All 7 product categories are displayed clearly",
+        "Products section has a heading '🛒 Products & Spare Parts Available' or similar",
+        "Product categories are presented in an organized, scannable format"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ProductsSection.tsx",
+          "operation": "create",
+          "description": "Create ProductsSection component displaying 7 product categories in a grid: Water Purifiers & All Spare Parts, Computers & Laptops, CCTV Cameras & Accessories, Washing Machine & Fridge Spare Parts, Networking Products & Accessories, Printers, Monitors & IT Equipment, Home Appliance Parts & Machines"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render ProductsSection component after the ServicesSection"
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create Why Choose Us section displaying 6 value propositions",
+      "acceptanceCriteria": [
+        "All 6 advantages are displayed with checkmarks or similar visual indicators",
+        "Section has a clear heading 'Why Choose Us?' or similar",
+        "Each value proposition is clearly readable and distinct"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/WhyChooseUsSection.tsx",
+          "operation": "create",
+          "description": "Create WhyChooseUsSection component displaying 6 value propositions with visual indicators: Expert Technical Support, Genuine Quality Products, Affordable Pricing, Quick Service & Installation, Complete One-Stop Solution, Sales + Service Under One Roof"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import and render WhyChooseUsSection component after the ProductsSection"
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Design website with professional, trustworthy visual theme for technical services business",
+      "acceptanceCriteria": [
+        "Overall design conveys professionalism and technical competence",
+        "Color scheme is cohesive and appropriate for a service business",
+        "Layout makes it easy to find services, products, and company information",
+        "Typography hierarchy clearly distinguishes headings, subheadings, and body text"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global CSS with professional color scheme using blue and orange tones (matching logo colors), define typography hierarchy, and add technical service-oriented styling variables"
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind theme with custom color palette for professional blue/orange branding, typography settings for clear hierarchy, and spacing utilities for clean layout"
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create Layout component providing consistent header with logo, professional navigation structure, and footer. Apply clean modern spacing and responsive design"
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all sections with Layout component to provide consistent professional structure and branding"
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Display generated company logo and hero background image as static assets",
+      "acceptanceCriteria": [
+        "Company logo is prominently displayed in the header or hero section",
+        "Hero background image enhances the professional appearance of the site",
+        "Images load correctly from the generated assets directory"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Add company logo image from frontend/public/assets/generated/smhk-logo.dim_300x300.png in the header section with appropriate sizing and positioning"
+        },
+        {
+          "path": "frontend/src/components/HeroSection.tsx",
+          "operation": "modify",
+          "description": "Integrate hero background image from frontend/public/assets/generated/hero-background.dim_1920x600.jpg as background for the hero section with proper responsive styling"
+        }
+      ]
+    }
+  ]
+}

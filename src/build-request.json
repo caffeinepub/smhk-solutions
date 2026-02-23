@@ -1,0 +1,131 @@
+{
+  "kind": "build_request",
+  "title": "Create SMHK Solutions business website",
+  "projectName": "SMHK Solutions",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a hero section displaying the company name 'SMHK SOLUTIONS', tagline 'Sales | Service | Installation | Support', and a brief description: 'SMHK SOLUTIONS is your trusted destination for complete IT, Electronics & Home Appliance Solutions. We provide reliable, fast, and affordable services for homes, offices, and businesses with expert technical support and quality products.'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "SMHK SOLUTIONS is your trusted destination for complete IT, Electronics & Home Appliance Solutions"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Hero section prominently displays 'SMHK SOLUTIONS' as the main heading",
+        "Tagline 'Sales | Service | Installation | Support' is visible below the company name",
+        "Company description is clearly readable and well-formatted"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a services section listing all 10 services offered: Computer & Laptop Sales and Service, CCTV Installation & Maintenance, Printer Repair & Setup, Network Solutions & New Network Design, Monitor Repair & Supply, Software Installation (Genuine & Client-Supported Solutions), Mobile Repair & Support, Water Purifier Installation & Service, Air Purifier Service, Fridge & Washing Machine Repair and Maintenance",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Our Services Include: Computer & Laptop Sales and Service, CCTV Installation & Maintenance"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 10 services are displayed in a visually organized grid or list format",
+        "Each service has a clear title matching the exact wording provided",
+        "Services section has a clear heading '🔧 Our Services Include' or similar"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Create a products section displaying 7 product categories: Water Purifiers & All Spare Parts, Computers & Laptops, CCTV Cameras & Accessories, Washing Machine & Fridge Spare Parts, Networking Products & Accessories, Printers, Monitors & IT Equipment, Home Appliance Parts & Machines",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Products & Spare Parts Available: Water Purifiers & All Spare Parts, Computers & Laptops"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 7 product categories are displayed clearly",
+        "Products section has a heading '🛒 Products & Spare Parts Available' or similar",
+        "Product categories are presented in an organized, scannable format"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create a 'Why Choose Us' section displaying 6 value propositions: Expert Technical Support, Genuine Quality Products, Affordable Pricing, Quick Service & Installation, Complete One-Stop Solution, Sales + Service Under One Roof",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "Why Choose Us? ✔ Expert Technical Support ✔ Genuine Quality Products"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All 6 advantages are displayed with checkmarks or similar visual indicators",
+        "Section has a clear heading 'Why Choose Us?' or similar",
+        "Each value proposition is clearly readable and distinct"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Design the website with a professional, trustworthy visual theme suitable for a technical services business. Use a clean, modern layout with a color scheme that conveys reliability and expertise. Incorporate warm, approachable tones balanced with professional blues or grays. Use clear typography with good hierarchy to make information easily scannable. Include subtle technical or service-oriented visual elements that reinforce the company's comprehensive solution offering.",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Overall design conveys professionalism and technical competence",
+        "Color scheme is cohesive and appropriate for a service business",
+        "Layout makes it easy to find services, products, and company information",
+        "Typography hierarchy clearly distinguishes headings, subheadings, and body text"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Display generated company logo image and service-related hero background image as static assets from frontend/public/assets/generated",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Company logo is prominently displayed in the header or hero section",
+        "Hero background image enhances the professional appearance of the site",
+        "Images load correctly from the generated assets directory"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use only React, TypeScript, Tailwind CSS, and Shadcn UI components for the frontend",
+    "Do not modify immutable frontend paths: frontend/src/hooks/useInternetIdentity.ts, frontend/src/hooks/useInternetIdentity.tsx, frontend/src/hooks/useActor.ts, frontend/src/main.tsx, frontend/src/components/ui",
+    "This is a static informational website with no backend data storage requirements"
+  ],
+  "nonGoals": [
+    "No e-commerce functionality or shopping cart",
+    "No appointment booking system",
+    "No user authentication or login system",
+    "No contact form or email integration",
+    "No real-time chat or customer support features",
+    "No inventory management system"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional logo for SMHK SOLUTIONS featuring technical/electronics elements with clean, modern styling in blue and orange tones (smhk-logo.dim_300x300.png)",
+      "Hero background image showing a clean, modern tech service workspace with computers, tools, and appliances in soft focus, professional lighting (hero-background.dim_1920x600.jpg)"
+    ],
+    "edits": []
+  }
+}

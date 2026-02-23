@@ -1,0 +1,19 @@
+{
+  "backend/main.mo": "Empty Motoko actor serving as the backend entry point for the Internet Computer canister.",
+  "feature_evidence.json": "Feature evidence report documenting implementation of hero, services, products, and why-choose-us sections with high confidence test mappings.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of frontend files describing styling, layout, and component structure for the SMHK Solutions website.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light and dark modes, defining design tokens for the application theme.",
+  "frontend/index.html": "HTML entry point with root div and module script reference for the React application titled 'SMHK SOLUTIONS'.",
+  "frontend/src/App.tsx": "Main React component composing Layout with HeroSection, ServicesSection, ProductsSection, and WhyChooseUsSection.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component with background image, company branding, tagline, description, CTA buttons, and quick stats display.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper with sticky header containing logo and navigation, plus footer with company info, quick links, and social media icons.",
+  "frontend/src/components/ProductsSection.tsx": "Products section displaying 7 product categories in a responsive grid with icons, badges, and item lists using Card components.",
+  "frontend/src/components/ServicesSection.tsx": "Services section showcasing 10 service offerings in a card grid with icons, titles, and descriptions for IT and home appliance solutions.",
+  "frontend/src/components/WhyChooseUsSection.tsx": "React component displaying a 'Why Choose Us' section with 6 advantage cards (expert support, quality products, pricing, speed, one-stop solution, sales+service) and a call-to-action card with contact information.",
+  "frontend/src/hooks/useActor.ts": "Custom React hook that creates and manages an ICP backend actor using React Query, automatically recreating the actor when identity changes and invalidating dependent queries.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context provider and hook for Internet Identity authentication, managing login/logout state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a professional blue/orange color scheme for light and dark modes using OKLCH color space.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query, Internet Identity provider, and renders the root App component.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the default theme with custom colors (using OKLCH), typography, animations, shadows, and container settings for the SMHK Solutions website.",
+  "project_state.json": "Project metadata defining SMHK Solutions as a multi-service business website for IT/electronics/appliances, listing existing features (hero, services, products, why-choose-us sections) and required brand images."
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Business website for SMHK SOLUTIONS - a multi-service company offering IT, Electronics & Home Appliance sales, service, installation, and support",
+  "architectural_notes": [
+    "Business website showcasing services and products",
+    "Multi-category service business (IT, Electronics, Home Appliances)",
+    "Focus on sales + service model"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional logo for SMHK SOLUTIONS featuring technical/electronics elements with clean, modern styling in blue and orange tones (smhk-logo.dim_300x300.png)\n- Hero background image showing a clean, modern tech service workspace with computers, tools, and appliances in soft focus, professional lighting (hero-background.dim_1920x600.jpg)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-displaying-the-company-name-smhk-solutions-tagline-sales-service-installation-support-and-a-brief-description-smhk-solutions-is-your-trusted-destination-for-complete-it-electronics-home-appliance-solutions-we-provide-reliable-fast-and-affordable-services-for-homes-offices-and-businesses-with-expert-technical-support-and-quality-products",
+      "title": "Create a hero section displaying the company name 'SMHK SOLUTIONS', tagline 'Sales | Service | Installation | Support', and a brief description: 'SMHK SOLUTIONS is your trusted destination for complete IT, Electronics & Home Appliance Solutions. We provide reliable, fast, and affordable services for homes, offices, and businesses with expert technical support and quality products.'",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-listing-all-10-services-offered-computer-laptop-sales-and-service-cctv-installation-maintenance-printer-repair-setup-network-solutions-new-network-design-monitor-repair-supply-software-installation-genuine-client-supported-solutions-mobile-repair-support-water-purifier-installation-service-air-purifier-service-fridge-washing-machine-repair-and-maintenance",
+      "title": "Create a services section listing all 10 services offered: Computer & Laptop Sales and Service, CCTV Installation & Maintenance, Printer Repair & Setup, Network Solutions & New Network Design, Monitor Repair & Supply, Software Installation (Genuine & Client-Supported Solutions), Mobile Repair & Support, Water Purifier Installation & Service, Air Purifier Service, Fridge & Washing Machine Repair and Maintenance",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-products-section-displaying-7-product-categories-water-purifiers-all-spare-parts-computers-laptops-cctv-cameras-accessories-washing-machine-fridge-spare-parts-networking-products-accessories-printers-monitors-it-equipment-home-appliance-parts-machines",
+      "title": "Create a products section displaying 7 product categories: Water Purifiers & All Spare Parts, Computers & Laptops, CCTV Cameras & Accessories, Washing Machine & Fridge Spare Parts, Networking Products & Accessories, Printers, Monitors & IT Equipment, Home Appliance Parts & Machines",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-why-choose-us-section-displaying-6-value-propositions-expert-technical-support-genuine-quality-products-affordable-pricing-quick-service-installation-complete-one-stop-solution-sales-service-under-one-roof",
+      "title": "Create a 'Why Choose Us' section displaying 6 value propositions: Expert Technical Support, Genuine Quality Products, Affordable Pricing, Quick Service & Installation, Complete One-Stop Solution, Sales + Service Under One Roof",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-the-website-with-a-professional-trustworthy-visual-theme-suitable-for-a-technical-services-business-use-a-clean-modern-layout-with-a-color-scheme-that-conveys-reliability-and-expertise-incorporate-warm-approachable-tones-balanced-with-professional-blues-or-grays-use-clear-typography-with-good-hierarchy-to-make-information-easily-scannable-include-subtle-technical-or-service-oriented-visual-elements-that-reinforce-the-company-s-comprehensive-solution-offering",
+      "title": "Design the website with a professional, trustworthy visual theme suitable for a technical services business. Use a clean, modern layout with a color scheme that conveys reliability and expertise. Incorporate warm, approachable tones balanced with professional blues or grays. Use clear typography with good hierarchy to make information easily scannable. Include subtle technical or service-oriented visual elements that reinforce the company's comprehensive solution offering.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-generated-company-logo-image-and-service-related-hero-background-image-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Display generated company logo image and service-related hero background image as static assets from frontend/public/assets/generated",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display company information and value propositions",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "List all services offered (Computer/Laptop, CCTV, Printer, Network, Monitor, Software, Mobile, Water Purifier, Air Purifier, Fridge, Washing Machine)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Display products and spare parts catalog",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Showcase company advantages (Expert Support, Quality, Affordability, Quick Service, One-Stop Solution)",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "SMHK SOLUTIONS",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

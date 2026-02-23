@@ -1,0 +1,10 @@
+{
+  "frontend/src/index.css": "Global styles with professional blue/orange OKLCH color system for light and dark modes, optimized for technical services business branding.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom blue/orange color palette, Inter font family, custom shadows, and animation utilities for professional design.",
+  "frontend/src/App.tsx": "Main application component that composes Layout with Hero, Services, Products, and WhyChooseUs sections.",
+  "frontend/src/components/Layout.tsx": "Layout component with sticky header featuring logo, navigation, footer with company info, quick links, and contact details including social media icons.",
+  "frontend/src/components/HeroSection.tsx": "Hero section with background image overlay, company name, tagline, description, CTA buttons, and quick stats display.",
+  "frontend/src/components/ServicesSection.tsx": "Services section displaying all 10 services in a responsive grid with icons, titles, and descriptions using Card components.",
+  "frontend/src/components/ProductsSection.tsx": "Products section showcasing 7 product categories with badges, icons, and item lists in a responsive grid layout.",
+  "frontend/src/components/WhyChooseUsSection.tsx": "Why Choose Us section displaying 6 value propositions with icons and a prominent CTA card for contact information."
+}
